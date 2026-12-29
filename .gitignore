@@ -1,0 +1,19 @@
+# CheckSumm user-specific state & logs (keep default preset only)
+CheckSumm.settings.json
+CheckSumm.builds.json
+CheckSumm.log
+CheckSumm.quiet
+CheckSumm.manifest.json
+
+# Generated reports & backups
+CheckSumm_Report_*.csv
+CheckSumm_Profile_*.zip
+_Archive/
+_tmp_*/
+
+# Windows & editor artifacts
+Thumbs.db
+desktop.ini
+*.lnk
+.vscode/
+.idea/
