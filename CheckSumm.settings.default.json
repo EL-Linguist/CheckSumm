@@ -1,0 +1,18 @@
+﻿{
+    "Favorite": "VODKA Continued",
+    "Favorites": [
+        "VODKA Continued"
+    ],
+    "FavoriteFolder": "",
+    "OnlyFavoriteBuild": false,
+    "OnlyFavoriteFolder": false,
+    "AutoExtract": false,
+    "CleanAfterExtract": false,
+    "PromptLaunch": false,
+    "SoundNotify": true,
+    "AutoCloseSuccess": false,
+    "LastBuild": "",
+    "LastFolder": "",
+    "Theme": "Cyan",
+    "Language": "EN"
+}
