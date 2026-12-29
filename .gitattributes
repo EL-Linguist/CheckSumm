@@ -1,0 +1,11 @@
+# Enforce Windows CRLF line endings for PowerShell 5.1 & Batch scripts
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.json text eol=crlf
+
+# Standard LF for Markdown and Git config files
+*.md text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+LICENSE text eol=lf
